@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { formatMonthDay, weekdayName } from "../lib/dates";
 import { formatDrive, formatTimeRange, placeLine } from "../lib/format";
 import type { Category, WeekendEvent } from "../lib/schema";
@@ -51,13 +52,27 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
 
   const accent =
     event.status === "moved" ? "bg-lake" : event.status === "scheduled" ? null : "bg-clay";
+  const [imageFailed, setImageFailed] = useState(false);
+  const image = event.image && !imageFailed ? event.image : null;
 
   return (
     <article
-      className={`flex overflow-hidden rounded-2xl border border-line bg-card ${
+      className={`overflow-hidden rounded-2xl border border-line bg-card ${
         event.status === "canceled" ? "opacity-70" : ""
       }`}
     >
+      {image ? (
+        <img
+          src={image.url}
+          alt={image.alt}
+          loading="lazy"
+          decoding="async"
+          referrerPolicy="no-referrer"
+          className="aspect-[16/9] w-full object-cover"
+          onError={() => setImageFailed(true)}
+        />
+      ) : null}
+      <div className="flex">
       {accent ? <div className={`w-1.5 shrink-0 ${accent}`} aria-hidden="true" /> : null}
       <div className="min-w-0 flex-1 p-4">
       <div className="flex items-start justify-between gap-3">
@@ -111,6 +126,7 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
           Open event page
         </a>
       ) : null}
+      </div>
       </div>
     </article>
   );

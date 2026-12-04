@@ -37,11 +37,17 @@ export const locationSchema = z.strictObject({
   driveMinutesFromHome: z.number().int().nonnegative().nullable(),
 });
 
+export const imageSchema = z.strictObject({
+  url: z.url(),
+  alt: z.string().min(1),
+});
+
 export const eventSchema = z.strictObject({
   id: z.string().min(1),
   name: z.string().min(1),
   category: categorySchema,
   url: z.url().nullable(),
+  image: imageSchema.nullable(),
   occurrences: z.array(occurrenceSchema),
   location: locationSchema,
   price: priceSchema.nullable(),
@@ -162,6 +168,9 @@ export const weekendSchema = z
 
       if (event.url && !/^https?:\/\//.test(event.url)) {
         issue(ctx, ["events", index, "url"], "url must start with http:// or https://");
+      }
+      if (event.image && !event.image.url.startsWith("https://")) {
+        issue(ctx, ["events", index, "image", "url"], "image url must be https");
       }
 
       if (event.status === "scheduled" && event.statusNotes) {

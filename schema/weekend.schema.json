@@ -168,6 +168,31 @@
               }
             ]
           },
+          "image": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "alt": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "url",
+                  "alt"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "occurrences": {
             "type": "array",
             "items": {
@@ -433,6 +458,7 @@
           "name",
           "category",
           "url",
+          "image",
           "occurrences",
           "location",
           "price",

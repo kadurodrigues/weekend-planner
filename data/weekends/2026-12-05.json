@@ -34,6 +34,10 @@
       "name": "A Merry Little Elm Christmas",
       "category": "holiday",
       "url": "https://www.discoverlittleelm.com/Events-Calendar/A-Merry-Little-Elm-Christmas-Parade-Tree-Lighting-2026",
+      "image": {
+        "url": "https://www.discoverlittleelm.com/files/content/tourism/v/18/events-calendar/modified-a-merry-little-elm-christmas/a-merry-little-elm-christmas-2026.png?w=1200",
+        "alt": "A Merry Little Elm Christmas"
+      },
       "occurrences": [
         {
           "date": "2026-12-05",
@@ -73,6 +77,10 @@
       "name": "Holiday Hangar Hangout at the National Aviation Education Center",
       "category": "holiday",
       "url": "https://flynaec.org/event/holiday-hangar-hangout-2026/",
+      "image": {
+        "url": "https://flynaec.org/wp-content/uploads/IMG_9987.jpg",
+        "alt": "Holiday Hangar Hangout at the National Aviation Education Center"
+      },
       "occurrences": [
         {
           "date": "2026-12-05",
@@ -112,6 +120,10 @@
       "name": "Dallas Holiday Parade",
       "category": "holiday",
       "url": "https://dallasholidayparade.com/",
+      "image": {
+        "url": "https://img1.wsimg.com/isteam/ip/0aafadda-2725-41f7-ae16-7b83dc70286e/1000031004.png",
+        "alt": "Dallas Holiday Parade"
+      },
       "occurrences": [
         {
           "date": "2026-12-05",
@@ -151,6 +163,10 @@
       "name": "Klyde Warren Park Mayor's Tree Lighting",
       "category": "holiday",
       "url": "https://www.klydewarrenpark.org/events-programming/tlc-2026",
+      "image": {
+        "url": "https://static1.squarespace.com/static/6488c7396092834fa8977799/64c039cdbd7da4096b042dae/6a9a3bdaa439514ff470f329/1796318093990/jay+brousseau+tree.jpg?format=1500w",
+        "alt": "Klyde Warren Park Mayor's Tree Lighting"
+      },
       "occurrences": [
         {
           "date": "2026-12-06",
@@ -190,6 +206,10 @@
       "name": "DSO: The Muppet Christmas Carol in Concert",
       "category": "concerts",
       "url": "https://www.dallassymphony.org/productions/disneys-the-muppet-christmas-carol-in-concert-live-to-film/",
+      "image": {
+        "url": "https://www.dallassymphony.org/wp-content/uploads/2026/02/Muppets_1600x900.jpg",
+        "alt": "DSO: The Muppet Christmas Carol in Concert"
+      },
       "occurrences": [
         { "date": "2026-12-05", "start": "19:30", "end": null, "notes": null },
         { "date": "2026-12-06", "start": "14:00", "end": null, "notes": null }
@@ -225,6 +245,7 @@
       "name": "Alamo Prime Steakhouse at Grandscape",
       "category": "food",
       "url": null,
+      "image": null,
       "occurrences": [
         {
           "date": "2026-12-05",
@@ -257,6 +278,10 @@
       "name": "Bethlehem Revisited in Waxahachie",
       "category": "holiday",
       "url": "https://www.eventbrite.com/e/bethlehem-revisited-2026-tickets-2005422665176",
+      "image": {
+        "url": "https://cdn.evbuc.com/images/910349563/80185612505/1/original.20241203-014832?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=da73b663a6465e1100232e1065cba10f",
+        "alt": "Bethlehem Revisited in Waxahachie"
+      },
       "occurrences": [
         {
           "date": "2026-12-06",
