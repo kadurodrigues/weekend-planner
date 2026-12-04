@@ -57,7 +57,7 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
 
   return (
     <article
-      className={`overflow-hidden rounded-2xl border border-line bg-card ${
+      className={`flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card ${
         event.status === "canceled" ? "opacity-70" : ""
       }`}
     >
@@ -72,9 +72,9 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
           onError={() => setImageFailed(true)}
         />
       ) : null}
-      <div className="flex">
+      <div className="flex flex-1">
       {accent ? <div className={`w-1.5 shrink-0 ${accent}`} aria-hidden="true" /> : null}
-      <div className="min-w-0 flex-1 p-4">
+      <div className="flex min-w-0 flex-1 flex-col p-4">
       <div className="flex items-start justify-between gap-3">
         <p className="text-sm font-semibold tracking-wide text-pine uppercase">
           {categoryLabels[event.category]}
@@ -117,14 +117,16 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
         </p>
       ))}
       {event.url ? (
-        <a
-          href={event.url}
-          target="_blank"
-          rel="noreferrer"
-          className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-pine px-4 font-semibold text-on-pine"
-        >
-          Open event page
-        </a>
+        <div className="mt-auto pt-4">
+          <a
+            href={event.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex min-h-11 w-full items-center justify-center rounded-xl bg-pine px-4 font-semibold text-on-pine"
+          >
+            Open event page
+          </a>
+        </div>
       ) : null}
       </div>
       </div>

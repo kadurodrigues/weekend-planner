@@ -110,13 +110,15 @@ export function WeekendView({ weekend, relation }: { weekend: Weekend; relation:
       ) : (
         <div className="flex flex-col gap-6">
           {groups.map((group) => (
-            <section key={group.id} aria-labelledby={`${group.id}-heading`} className="flex scroll-mt-80 flex-col gap-3">
+            <section key={group.id} aria-labelledby={`${group.id}-heading`} className="scroll-mt-80">
               <h2 id={`${group.id}-heading`} className="font-display text-2xl leading-none">
                 {group.label}
               </h2>
-              {group.events.map((event) => (
-                <EventCard key={`${group.id}-${event.id}`} event={event} focusDate={group.date} />
-              ))}
+              <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
+                {group.events.map((event) => (
+                  <EventCard key={`${group.id}-${event.id}`} event={event} focusDate={group.date} />
+                ))}
+              </div>
             </section>
           ))}
         </div>
