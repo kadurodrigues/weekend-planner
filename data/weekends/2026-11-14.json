@@ -1,0 +1,43 @@
+{
+  "weekOf": "2026-11-14",
+  "generatedAt": null,
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": null,
+  "easyPlan": null,
+  "events": [
+    {
+      "id": "2026-11-14-trains-at-northpark",
+      "name": "Trains at NorthPark",
+      "category": "holiday",
+      "url": null,
+      "image": null,
+      "occurrences": [],
+      "location": {
+        "name": "NorthPark",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 13,
+        "adultMax": null,
+        "childNote": "Under 2 free",
+        "parkingNote": null,
+        "display": "$13 adults, under 2 free"
+      },
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": null,
+      "tags": []
+    }
+  ]
+}

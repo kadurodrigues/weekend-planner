@@ -1,0 +1,320 @@
+{
+  "weekOf": "2026-12-05",
+  "generatedAt": "2026-12-04T12:37:00-06:00",
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": {
+    "summary": "Plan indoor Saturday, outdoor Sunday.",
+    "source": null,
+    "days": [
+      {
+        "date": "2026-12-05",
+        "label": "Saturday",
+        "condition": "storms",
+        "highF": 76,
+        "lowF": null,
+        "outdoorRecommended": false,
+        "notes": "Risk of damaging wind, hail, and isolated tornadoes."
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Sunday",
+        "condition": "sunny",
+        "highF": 65,
+        "lowF": 42,
+        "outdoorRecommended": true,
+        "notes": "Sunny, about 42°F at night."
+      }
+    ]
+  },
+  "easyPlan": "Saturday morning at the aviation center or Farmers Market, nap through the storms, early dinner at Grandscape. Sunday afternoon at Klyde Warren, or stay closer with Plano's Dickens or Addison Aglow.",
+  "events": [
+    {
+      "id": "2026-12-05-merry-little-elm-christmas",
+      "name": "A Merry Little Elm Christmas",
+      "category": "holiday",
+      "url": "https://www.discoverlittleelm.com/Events-Calendar/A-Merry-Little-Elm-Christmas-Parade-Tree-Lighting-2026",
+      "image": {
+        "url": "https://www.discoverlittleelm.com/files/content/tourism/v/18/events-calendar/modified-a-merry-little-elm-christmas/a-merry-little-elm-christmas-2026.png?w=1200",
+        "alt": "A Merry Little Elm Christmas"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-05",
+          "start": "17:00",
+          "end": "21:00",
+          "notes": "Tree lighting at 6. Mrs. Claus storytime 5–6."
+        }
+      ],
+      "location": {
+        "name": "The Lakefront",
+        "city": "Little Elm",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "changed",
+      "statusNotes": "Parade, market, concert, and Grinch screening canceled. Still on: Santa photos at Tinman Social, Mrs. Claus storytime 5–6, and tree lighting at 6.",
+      "summary": "Right at home at the Lakefront.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-05-holiday-hangar-hangout",
+      "name": "Holiday Hangar Hangout at the National Aviation Education Center",
+      "category": "holiday",
+      "url": "https://flynaec.org/event/holiday-hangar-hangout-2026/",
+      "image": {
+        "url": "https://flynaec.org/wp-content/uploads/IMG_9987.jpg",
+        "alt": "Holiday Hangar Hangout at the National Aviation Education Center"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "13:00",
+          "notes": "Free Santa photos 10–noon."
+        }
+      ],
+      "location": {
+        "name": "National Aviation Education Center",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 10,
+        "adultMax": null,
+        "childNote": "Free for kids 5 and under",
+        "parkingNote": null,
+        "display": "$10 adults, free for kids 5 and under"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Toddler-friendly rainy-morning pick.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Indoors in Dallas.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-05-dallas-holiday-parade",
+      "name": "Dallas Holiday Parade",
+      "category": "holiday",
+      "url": "https://dallasholidayparade.com/",
+      "image": {
+        "url": "https://img1.wsimg.com/isteam/ip/0aafadda-2725-41f7-ae16-7b83dc70286e/1000031004.png",
+        "alt": "Dallas Holiday Parade"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-05",
+          "start": "08:30",
+          "end": null,
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Commerce St",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": "Under 2 on a lap free",
+        "parkingNote": null,
+        "display": "Free curbside; bleachers from $30"
+      },
+      "kidFriendly": "with-caveats",
+      "kidNotes": "Toddler-OK if the weather holds. Strollers go under the bleachers.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Free curbside downtown on Commerce St.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-05-klyde-warren-tree-lighting",
+      "name": "Klyde Warren Park Mayor's Tree Lighting",
+      "category": "holiday",
+      "url": "https://www.klydewarrenpark.org/events-programming/tlc-2026",
+      "image": {
+        "url": "https://static1.squarespace.com/static/6488c7396092834fa8977799/64c039cdbd7da4096b042dae/6a9a3bdaa439514ff470f329/1796318093990/jay+brousseau+tree.jpg?format=1500w",
+        "alt": "Klyde Warren Park Mayor's Tree Lighting"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-06",
+          "start": "16:00",
+          "end": "18:00",
+          "notes": "Lighting at 6."
+        }
+      ],
+      "location": {
+        "name": "Klyde Warren Park",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "moved",
+      "statusNotes": "Moved to Sunday 4–6 PM.",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-05-dso-muppet-christmas-carol",
+      "name": "DSO: The Muppet Christmas Carol in Concert",
+      "category": "concerts",
+      "url": "https://www.dallassymphony.org/productions/disneys-the-muppet-christmas-carol-in-concert-live-to-film/",
+      "image": {
+        "url": "https://www.dallassymphony.org/wp-content/uploads/2026/02/Muppets_1600x900.jpg",
+        "alt": "DSO: The Muppet Christmas Carol in Concert"
+      },
+      "occurrences": [
+        { "date": "2026-12-05", "start": "19:30", "end": null, "notes": null },
+        { "date": "2026-12-06", "start": "14:00", "end": null, "notes": null }
+      ],
+      "location": {
+        "name": "The Meyerson",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 65,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "From about $65"
+      },
+      "kidFriendly": "no",
+      "kidNotes": "Sunday matinee is the family-friendly slot, but it is long for a toddler and works better as a date.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-05-alamo-prime-grandscape",
+      "name": "Alamo Prime Steakhouse at Grandscape",
+      "category": "food",
+      "url": null,
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-05",
+          "start": null,
+          "end": null,
+          "notes": "Early dinner"
+        }
+      ],
+      "location": {
+        "name": "Grandscape",
+        "city": "The Colony",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 15
+      },
+      "price": null,
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "New in The Colony. Early dinner suggestion for a stormy Saturday. About 15 minutes from home.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-05-bethlehem-revisited",
+      "name": "Bethlehem Revisited in Waxahachie",
+      "category": "holiday",
+      "url": "https://www.eventbrite.com/e/bethlehem-revisited-2026-tickets-2005422665176",
+      "image": {
+        "url": "https://cdn.evbuc.com/images/910349563/80185612505/1/original.20241203-014832?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=da73b663a6465e1100232e1065cba10f",
+        "alt": "Bethlehem Revisited in Waxahachie"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-06",
+          "start": "18:00",
+          "end": "21:00",
+          "notes": "Living nativity with animals."
+        }
+      ],
+      "location": {
+        "name": null,
+        "city": "Waxahachie",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 60
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "About an hour away.",
+      "tags": []
+    }
+  ]
+}
