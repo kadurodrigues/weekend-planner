@@ -1,0 +1,49 @@
+{
+  "weekOf": "2026-11-21",
+  "generatedAt": null,
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": null,
+  "easyPlan": null,
+  "events": [
+    {
+      "id": "2026-11-21-southlake-tree-lighting",
+      "name": "Southlake Tree Lighting",
+      "category": "holiday",
+      "url": null,
+      "occurrences": [
+        {
+          "date": "2026-11-21",
+          "start": "16:30",
+          "end": "20:30",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": null,
+        "city": "Southlake",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": null,
+      "tags": []
+    }
+  ]
+}

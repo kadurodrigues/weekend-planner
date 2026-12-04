@@ -1,0 +1,35 @@
+{
+  "weekOf": "2026-11-28",
+  "generatedAt": null,
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": null,
+  "easyPlan": null,
+  "events": [
+    {
+      "id": "2026-11-28-santas-christmas-market",
+      "name": "Santa's Christmas Market",
+      "category": "holiday",
+      "url": null,
+      "occurrences": [],
+      "location": {
+        "name": null,
+        "city": "Denton",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Closest pick to home.",
+      "tags": []
+    }
+  ]
+}
