@@ -36,7 +36,7 @@ export function FilterBar({
     filters.distance !== "any";
 
   return (
-    <div className="sticky top-0 z-10 -mx-4 border-b border-line bg-paper/95 px-4 py-2 backdrop-blur-sm">
+    <div className="sticky top-0 z-10 -mx-4 border-b border-line bg-paper/95 px-4 py-2 backdrop-blur-sm md:-mx-8 md:px-8">
       <div className="flex items-center justify-between gap-3">
         <h2 className="text-sm font-semibold tracking-wide text-pine uppercase">Filters</h2>
         <div className="flex items-center gap-3 text-sm text-muted">

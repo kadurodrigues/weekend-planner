@@ -40,7 +40,7 @@ export function App() {
       >
         Skip to content
       </a>
-      <div className="mx-auto flex w-full max-w-lg flex-col px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
+      <div className="mx-auto flex w-full max-w-5xl flex-col px-4 pt-[max(0.75rem,env(safe-area-inset-top))] md:px-8">
         <header className="flex items-center justify-between gap-3 py-2">
           <Link to="/" className="min-h-11 py-2">
             <span className="block font-display text-xl leading-none text-pine">Weekend Planner</span>
