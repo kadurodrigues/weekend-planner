@@ -4,7 +4,7 @@ import { FilterBar } from "./FilterBar";
 import { Link } from "../router";
 import { addDays, formatMonthDay, formatWeekShort, formatYear, weekdayName } from "../lib/dates";
 import { defaultFilters, eventMatches, occursOn, sortForDay, type Filters } from "../lib/filters";
-import { formatGeneratedAt } from "../lib/format";
+import { cx, formatListedDay } from "../lib/format";
 import type { Weekend, WeekendEvent } from "../lib/schema";
 import type { WeekendRelation } from "../lib/currentWeekend";
 
@@ -45,9 +45,9 @@ export function WeekendView({ weekend, relation }: { weekend: Weekend; relation:
           {formatYear(saturday)} · times in CT
         </p>
         {weekend.generatedAt ? (
-          <p className="mt-1 text-base text-muted">Listed {formatGeneratedAt(weekend.generatedAt)}</p>
+          <p className="mt-1 text-base text-muted">Listed {formatListedDay(weekend.generatedAt)}</p>
         ) : (
-          <p className="mt-1 text-base text-muted">Saved from the Friday roundup. Some details were not in that message.</p>
+          <p className="mt-1 text-base text-muted">From that Friday's note. A few details weren't included.</p>
         )}
       </header>
 
@@ -60,17 +60,28 @@ export function WeekendView({ weekend, relation }: { weekend: Weekend; relation:
             {[...weekend.weather.days]
               .sort((a, b) => a.date.localeCompare(b.date))
               .map((day) => (
-                <div key={day.date} className="rounded-xl bg-chip px-3 py-3">
+                <div
+                  key={day.date}
+                  className={cx(
+                    "rounded-xl px-3 py-3",
+                    day.outdoorRecommended ? "bg-chip" : "border border-clay bg-clay/10",
+                  )}
+                >
                   <p className="text-sm font-semibold tracking-wide uppercase">{day.label}</p>
-                  {day.highF != null ? (
-                    <p className="mt-1 font-display text-4xl leading-none">{Math.round(day.highF)}°</p>
-                  ) : null}
-                  <p className="mt-1 text-base capitalize">{day.condition}</p>
-                  {day.lowF != null ? <p className="text-sm text-muted">Low {Math.round(day.lowF)}°</p> : null}
-                  <p className="mt-2 text-sm leading-snug font-semibold">
+                  <p
+                    className={cx(
+                      "mt-2 text-base leading-snug font-semibold",
+                      day.outdoorRecommended ? "" : "text-clay",
+                    )}
+                  >
                     {day.outdoorRecommended ? "Good to be outside" : "Plan indoor time"}
                   </p>
-                  {day.notes ? <p className="mt-1 text-sm leading-snug text-muted">{day.notes}</p> : null}
+                  {day.notes ? <p className="mt-1 text-base leading-snug">{day.notes}</p> : null}
+                  <p className="mt-2 text-sm leading-snug text-muted capitalize">
+                    {day.condition}
+                    {day.highF != null ? ` · ${Math.round(day.highF)}°` : ""}
+                    {day.lowF != null ? ` · low ${Math.round(day.lowF)}°` : ""}
+                  </p>
                 </div>
               ))}
           </div>
@@ -81,7 +92,7 @@ export function WeekendView({ weekend, relation }: { weekend: Weekend; relation:
         </section>
       ) : (
         <p className="rounded-2xl border border-line bg-card px-4 py-3 text-base text-muted">
-          Weather was not in the saved list.
+          No forecast with this one.
         </p>
       )}
 
@@ -93,11 +104,14 @@ export function WeekendView({ weekend, relation }: { weekend: Weekend; relation:
               Easy plan
             </h2>
             <p className="mt-2 text-base leading-relaxed">{weekend.easyPlan}</p>
+            <p className="mt-2 text-base leading-snug text-muted">
+              If a stop here doesn't have a card below, it was only mentioned in the plan.
+            </p>
           </div>
         </section>
       ) : (
         <p className="rounded-2xl border border-line bg-card px-4 py-3 text-base text-muted">
-          No easy plan was saved with this list.
+          No easy plan with this one.
         </p>
       )}
 
@@ -110,8 +124,8 @@ export function WeekendView({ weekend, relation }: { weekend: Weekend; relation:
       ) : (
         <div className="flex flex-col gap-6">
           {groups.map((group) => (
-            <section key={group.id} aria-labelledby={`${group.id}-heading`} className="scroll-mt-80">
-              <h2 id={`${group.id}-heading`} className="font-display text-2xl leading-none">
+            <section key={group.id} aria-labelledby={`${group.id}-heading`} className="scroll-mt-16">
+              <h2 id={`${group.id}-heading`} className="scroll-mt-16 font-display text-2xl leading-none">
                 {group.label}
               </h2>
               <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
