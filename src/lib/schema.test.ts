@@ -103,14 +103,16 @@ describe("weekend files", () => {
     const dir = mkdtempSync(join(tmpdir(), "weekends-"));
     try {
       cpSync(dataDir, dir, { recursive: true });
-      const file = join(dir, "2026-12-05.json");
+      const index = JSON.parse(readFileSync(join(dir, "index.json"), "utf8")) as { weeks: string[] };
+      const newest = index.weeks[0];
+      const file = join(dir, `${newest}.json`);
       const json = JSON.parse(readFileSync(file, "utf8")) as Record<string, unknown>;
       json.generatedAt = null;
       json.weather = null;
       json.easyPlan = null;
       writeFileSync(file, JSON.stringify(json));
       const issues = validateWeekendDir(dir);
-      expect(issues.some((issue) => issue.file === "2026-12-05.json" && /newest week/.test(issue.message))).toBe(
+      expect(issues.some((issue) => issue.file === `${newest}.json` && /newest week/.test(issue.message))).toBe(
         true,
       );
     } finally {
