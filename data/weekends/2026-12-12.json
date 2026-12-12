@@ -1,0 +1,711 @@
+{
+  "weekOf": "2026-12-12",
+  "generatedAt": "2026-12-11T12:32:00-06:00",
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": {
+    "summary": "Do the outdoor plans on Saturday and keep Sunday afternoon indoors or in the car.",
+    "source": "NWS",
+    "days": [
+      {
+        "date": "2026-12-12",
+        "label": "Saturday",
+        "condition": "sunny",
+        "highF": 76,
+        "lowF": 45,
+        "outdoorRecommended": true,
+        "notes": "Mostly sunny and warm, with southwest gusts up to 30 mph. Clear at night."
+      },
+      {
+        "date": "2026-12-13",
+        "label": "Sunday",
+        "condition": "showers",
+        "highF": 56,
+        "lowF": 33,
+        "outdoorRecommended": false,
+        "notes": "Cool, with the high dropping to about 50. Rain showers are likely after noon (60%). A 30% chance of showers at night."
+      }
+    ]
+  },
+  "easyPlan": "Saturday morning, sled and see Santa at Christmas at the Ranch in Highland Village (10–2), nap, then Holidays at the Heard or McKinney's Parade of Lights at 6. Sunday, catch Tamale Weekend before the noon showers, then drive through Gift of Lights after dark.",
+  "events": [
+    {
+      "id": "2026-12-12-christmas-at-the-ranch",
+      "name": "Christmas at the Ranch",
+      "category": "holiday",
+      "url": "https://www.highlandvillage.org/992/Christmas-at-the-Ranch",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "14:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Doubletree Ranch Park",
+        "city": "Highland Village",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Close to home. Santa photos, reindeer, a snow hill for sledding, a snow play area, trackless trains, bounce houses, and crafts. Shuttle from Copperas Branch Park. The city says to arrive around noon for shorter lines.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-saturyay-christmas-edition",
+      "name": "SaturYay: Christmas Edition",
+      "category": "holiday",
+      "url": "https://frisco.city/events/saturyay-christmas-edition-2026-12-12-frisco",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "12:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Kaleidoscope Park",
+        "city": "Frisco",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Easy to fit in before nap.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Train rides, Santa photos, letters to Santa, crafts, and lawn games.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-mckinney-rotary-parade-of-lights",
+      "name": "McKinney Rotary Parade of Lights",
+      "category": "holiday",
+      "url": "https://www.visitmckinney.com/events/mckinney-rotary-parade-of-lights-g21sx8xi",
+      "image": {
+        "url": "https://www.visitmckinney.com/sites/mckinney/media/6fa5cbd65160b67f.jpg",
+        "alt": "McKinney Rotary Parade of Lights promo"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "18:00",
+          "end": "20:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Historic Downtown McKinney",
+        "city": "McKinney",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": "Arrive early to park.",
+        "display": "Free"
+      },
+      "kidFriendly": "with-caveats",
+      "kidNotes": "Crowds and noise, so bring earmuffs.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "27th year, with lit floats and music. Arrive early to park.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-holidays-at-the-heard",
+      "name": "Holidays at the Heard",
+      "category": "holiday",
+      "url": "https://www.heardmuseum.org/holidays-at-the-heard/",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "18:00",
+          "end": "21:00",
+          "notes": "The dry night."
+        },
+        {
+          "date": "2026-12-13",
+          "start": "18:00",
+          "end": "21:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "The Heard",
+        "city": "McKinney",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 17,
+        "adultMax": null,
+        "childNote": "Ages 3–12 $14, ages 2 and under free",
+        "parkingNote": null,
+        "display": "Adults $17, ages 3–12 $14, ages 2 and under free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": true,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "A nature-trail walk past animatronic dinosaurs covered in Christmas lights, with Santa greetings and North Pole calls. Also Friday, Dec 11, 6–9 PM. Buy tickets online in advance.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-christmas-in-the-park",
+      "name": "Christmas in the Park",
+      "category": "holiday",
+      "url": "https://www.cityofmesquite.com/m/NewsFlash/Home/Detail/2592",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "14:00",
+          "end": "20:00",
+          "notes": null
+        },
+        {
+          "date": "2026-12-13",
+          "start": "14:00",
+          "end": "20:00",
+          "notes": "Go Saturday because of Sunday's rain."
+        }
+      ],
+      "location": {
+        "name": "Westlake Park",
+        "city": "Mesquite",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free; optional ride wristbands $15 for non-residents"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "moved",
+      "statusNotes": "Rescheduled from Dec 5–6 because of the weather.",
+      "summary": "Cocoa, crafts, Santa photos, and a fireworks send-off from Santa.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-gift-of-lights-at-texas-motor-speedway",
+      "name": "Gift of Lights at Texas Motor Speedway",
+      "category": "holiday",
+      "url": "https://www.giftoflightstexas.com/",
+      "image": {
+        "url": "https://static.wixstatic.com/media/72c363_0a435e99da544f458ea2bd7c04b858fe%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/72c363_0a435e99da544f458ea2bd7c04b858fe%7Emv2.jpg",
+        "alt": "Gift of Lights display at Texas Motor Speedway"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": null,
+          "end": "22:00",
+          "notes": null
+        },
+        {
+          "date": "2026-12-13",
+          "start": "18:00",
+          "end": "21:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Texas Motor Speedway",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 35,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "$35 per car"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "The baby stays warm in the car seat and can fall asleep.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "About 2 miles of lights. A drive-through, and the best rainy-night option. Also Friday until 10 PM.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-do-portugal-circus-a-night-before-christmas",
+      "name": "Do Portugal Circus: A Night Before Christmas",
+      "category": "holiday",
+      "url": "https://littleelm.city/events/do-portugal-circus-a-night-before-christmas-2026-12-11-little-elm",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": null,
+          "end": null,
+          "notes": "Shows at 2, 5, and 8 PM."
+        },
+        {
+          "date": "2026-12-13",
+          "start": null,
+          "end": null,
+          "notes": "Show times weren't confirmed."
+        }
+      ],
+      "location": {
+        "name": "Little Elm Park",
+        "city": "Little Elm",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 15,
+        "adultMax": 50,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "$15–$50"
+      },
+      "kidFriendly": "with-caveats",
+      "kidNotes": "Loud music. The 2 PM show works around nap.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Under a big top right in Little Elm, so it's a good covered option. Runs Dec 11–27 with several shows a day.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-family-holidays-with-the-dso",
+      "name": "Family Holidays with the DSO",
+      "category": "concerts",
+      "url": "https://www.dallassymphony.org/productions/family-holidays-2026/",
+      "image": {
+        "url": "https://www.dallassymphony.org/wp-content/uploads/2026/02/25-26-Web-1600x900_HOL03-Family-Holidays-with-the-DSO.jpg",
+        "alt": "Family Holidays with the DSO artwork"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "11:00",
+          "end": "12:00",
+          "notes": "Lobby activities 9:45–10:45 AM, including trying instruments and crafts."
+        }
+      ],
+      "location": {
+        "name": "Meyerson",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 48,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "From $48"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "The most toddler-friendly concert of the weekend.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "A one-hour all-ages concert with a singalong and indoor snowfall.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-molly-tuttle-with-marty-stuart-and-his-fabulous-superlatives",
+      "name": "Molly Tuttle with Marty Stuart and His Fabulous Superlatives",
+      "category": "concerts",
+      "url": "https://www.jambase.com/show/molly-tuttle-longhorn-ballroom-20261212",
+      "image": {
+        "url": "https://www.jambase.com/wp-content/uploads/2025/07/molly-tuttle-press-2025-yildiz-3-1200x675.jpg",
+        "alt": "Molly Tuttle press photo"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "20:00",
+          "end": null,
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Longhorn Ballroom",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "no",
+      "kidNotes": "A date night; not for the toddler.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-joshua-ray-walker-plus-the-thank-you-for-listening-documentary-screening",
+      "name": "Joshua Ray Walker plus the \"Thank You For Listening\" documentary screening",
+      "category": "concerts",
+      "url": "https://www.prekindle.com/event/13141-joshua-ray-walker-dallas",
+      "image": {
+        "url": "https://s3.us-east-1.amazonaws.com/prekindle.com/image/id/-2852527949085478084",
+        "alt": "Joshua Ray Walker at The Kessler"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "20:00",
+          "end": null,
+          "notes": "Doors at 7 PM. All ages."
+        }
+      ],
+      "location": {
+        "name": "The Kessler",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "no",
+      "kidNotes": "Date night.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-tamale-weekend-at-dallas-farmers-market",
+      "name": "Tamale Weekend at Dallas Farmers Market",
+      "category": "food",
+      "url": "https://www.eventbrite.com/e/tamale-weekend-at-the-dallas-farmers-market-tickets-2004902896534",
+      "image": {
+        "url": "https://cdn.evbuc.com/images/1198087024/278236672885/1/original.20261116-165850?crop=focalpoint&fit=crop&w=940&auto=format,compress&q=75&sharp=10&fp-x=0.532&fp-y=0.605&s=462e87efdab91ae2a0775d4a08fcc9df",
+        "alt": "Tamale Weekend at Dallas Farmers Market"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "17:00",
+          "notes": null
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "17:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Dallas Farmers Market",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free entry"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "About 10 tamale vendors, live music, demos, storytime, and kids' activities. Mostly under cover in the Shed.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-insurgent-at-dallas-farmers-market",
+      "name": "Insurgent at Dallas Farmers Market",
+      "category": "food",
+      "url": "https://dallas.culturemap.com/news/restaurants-bars/where-to-eat-december-2026/",
+      "image": {
+        "url": "https://dallas.culturemap.com/media-library/insurgent.jpg?id=67782017&width=980",
+        "alt": "Insurgent chef-owners Gabby and Sam Lopez"
+      },
+      "occurrences": [],
+      "location": {
+        "name": "Dallas Farmers Market",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "The award-winning Denton food truck's new brick-and-mortar spot, with a Koji fried chicken sandwich, a prime rib sandwich, and rotating pastries. Right next to Tamale Weekend. Hours weren't confirmed.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-blueys-aussie-christmas-sand-globe",
+      "name": "Bluey's Aussie Christmas Sand Globe",
+      "category": "day-trip",
+      "url": "https://fortworthstockyards.com/events/blueys-aussie-christmas/",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "11:00",
+          "end": "20:00",
+          "notes": null
+        },
+        {
+          "date": "2026-12-13",
+          "start": "11:00",
+          "end": "18:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "RFD-TV Lawns",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 60
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "A walk-in sand globe photo spot at the Fort Worth Stockyards, with Bluey games and free keepsakes while they last. Walk-ins are welcome, and advance registration is encouraged. About an hour away; pair it with a stroll through the Stockyards.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-bethlehem-revisited",
+      "name": "Bethlehem Revisited",
+      "category": "day-trip",
+      "url": "https://www.eventbrite.com/e/bethlehem-revisited-2026-tickets-2005422665176",
+      "image": {
+        "url": "https://cdn.evbuc.com/images/910349563/80185612505/1/original.20241203-014832?crop=focalpoint&fit=crop&w=940&auto=format,compress&q=75&sharp=10&fp-x=0.532&fp-y=0.5&s=da73b663a6465e1100232e1065cba10f",
+        "alt": "Bethlehem Revisited living nativity"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "18:00",
+          "end": "21:00",
+          "notes": "The dry night."
+        },
+        {
+          "date": "2026-12-13",
+          "start": "18:00",
+          "end": "21:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": null,
+        "city": "Waxahachie",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Final weekend. A living nativity with animals. Also Friday, Dec 11, 6–9 PM.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-fiestas-navidenas",
+      "name": "Fiestas Navideñas",
+      "category": "holiday",
+      "url": "https://content.govdelivery.com/accounts/TXDALLAS/bulletins/4359e6c",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "13:00",
+          "end": "21:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Latino Cultural Center",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Latin American holiday music, workshops, vendors, and food at 2600 Live Oak St. Family-friendly.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-heritage-hollow-miniature-christmas-village",
+      "name": "Heritage Hollow miniature Christmas village",
+      "category": "holiday",
+      "url": "https://the380connector.com/a/your-380-weekend-december-11-13-2026",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "17:00",
+          "notes": "Closed Sunday."
+        }
+      ],
+      "location": {
+        "name": "Frisco Heritage Museum",
+        "city": "Frisco",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "A good short stroller stop.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": true,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Tiny lit Christmas houses and birch trees.",
+      "tags": []
+    }
+  ]
+}
