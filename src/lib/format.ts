@@ -1,12 +1,9 @@
-export function formatGeneratedAt(iso: string): string {
+export function formatListedDay(iso: string): string {
   return new Intl.DateTimeFormat("en-US", {
     timeZone: "America/Chicago",
     weekday: "long",
     month: "short",
     day: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-    timeZoneName: "short",
   }).format(new Date(iso));
 }
 
