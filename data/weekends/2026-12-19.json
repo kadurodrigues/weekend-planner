@@ -1,0 +1,670 @@
+{
+  "weekOf": "2026-12-19",
+  "generatedAt": "2026-12-18T12:40:00-06:00",
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": {
+    "summary": "Sunny and mild all weekend — Saturday high 59°F / night low 43°F (clear, light wind) and Sunday high 66°F / night low 53°F (sunny, breezy south wind with gusts up to 20 mph). Great outdoor daytime weather; pack warm layers for evening lights.",
+    "source": "NWS",
+    "days": [
+      {
+        "date": "2026-12-19",
+        "label": "Saturday",
+        "condition": "sunny",
+        "highF": 59,
+        "lowF": 43,
+        "outdoorRecommended": true,
+        "notes": "Sunny and mild with light south-southwest wind (0–10 mph). Clear and chilly at night (low around 43°F)."
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Sunday",
+        "condition": "sunny",
+        "highF": 66,
+        "lowF": 53,
+        "outdoorRecommended": true,
+        "notes": "Sunny and pleasant with south wind around 10 mph and gusts up to 20 mph. Partly cloudy at night (low around 53°F)."
+      }
+    ]
+  },
+  "easyPlan": "Saturday morning, stroll Arbor Hills Nature Preserve or grab lunch at Plano's Texas Halal Fest, nap, then hit Santa Saturday at Klyde Warren Park (1–4 PM) or the HavanaNRG concert night at Vitruvian Lights (6–10 PM); Sunday, play in the snow at Richardson's North Pole in the Plaza (1–5 PM) and swing through Frisco's Christmas in the Square (6–10 PM) on the way home.",
+  "events": [
+    {
+      "id": "2026-12-19-christmas-in-the-square",
+      "name": "Christmas in the Square",
+      "category": "holiday",
+      "url": "https://www.friscosquare.com/cits-overview/",
+      "image": {
+        "url": "https://static1.squarespace.com/static/5e39e65a1a207c2bf6a8f28c/t/619553a947ec884f508055c6/1637176236970/CITS+2021+v.1+%28Instagram+Post%29.png?format=1500w",
+        "alt": "Christmas in the Square at Frisco Square"
+      },
+      "occurrences": [
+        { "date": "2026-12-19", "start": "18:00", "end": "22:00", "notes": null },
+        { "date": "2026-12-20", "start": "18:00", "end": "22:00", "notes": null }
+      ],
+      "location": {
+        "name": "Frisco Square",
+        "city": "Frisco",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 15
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Nightly choreographed light and music show (~15 min from Little Elm); toddler-friendly by stroller or warm car tuned to 107.3 FM.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-vitruvian-lights",
+      "name": "Vitruvian Lights: HavanaNRG Concert Night",
+      "category": "holiday",
+      "url": "https://visitaddison.com/events/vitruvian-park/",
+      "image": {
+        "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/clients/addisontx/Visit_Addison_Website_Heroes_7__61159135-206c-44c3-9918-c007c12944fb.jpg",
+        "alt": "Vitruvian Lights glowing holiday trees at Vitruvian Park in Addison"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-19",
+          "start": "18:00",
+          "end": "22:00",
+          "notes": "Special concert night with HavanaNRG Latin Orchestra, food trucks, free Santa photos, and balloon artist"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "17:00",
+          "end": "23:00",
+          "notes": "Quieter walk-through lights nightly"
+        }
+      ],
+      "location": {
+        "name": "Vitruvian Park",
+        "city": "Addison",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": "$15 event parking",
+        "display": "Free admission; $15 event parking"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Live Latin orchestra, food trucks, free Santa photos, and balloon artist on Saturday night, or quieter walk-through lights Sunday. Stroller-friendly paved park paths.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-santa-saturday-klyde-warren-park",
+      "name": "Santa Saturday at Klyde Warren Park",
+      "category": "holiday",
+      "url": "https://www.klydewarrenpark.org/events-programming/santa-saturday-12-19",
+      "image": {
+        "url": "https://static1.squarespace.com/static/6488c7396092834fa8977799/64c039cdbd7da4096b042dae/6a9ecbc620547d41334a3e45/1795032021123/Santa.png?format=1500w",
+        "alt": "Santa Saturday at Klyde Warren Park"
+      },
+      "occurrences": [
+        { "date": "2026-12-19", "start": "13:00", "end": "16:00", "notes": null }
+      ],
+      "location": {
+        "name": "Klyde Warren Park",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Free Santa photos in the park; toddler-friendly daytime slot with playground, food trucks, stroller access, and restrooms/changing tables.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-north-pole-in-the-plaza",
+      "name": "North Pole in the Plaza",
+      "category": "holiday",
+      "url": "https://citylinedfw.com/events/north-pole-in-the-plaza/",
+      "image": {
+        "url": "https://citylinedfw.com/wp-content/uploads/2024/09/121623_CityLine_KathyTran_IMG_5930-aspect-ratio-2880-1040-1.jpg",
+        "alt": "Families playing in snow at CityLine Plaza for North Pole in the Plaza"
+      },
+      "occurrences": [
+        { "date": "2026-12-20", "start": "13:00", "end": "17:00", "notes": null }
+      ],
+      "location": {
+        "name": "CityLine Plaza",
+        "city": "Richardson",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": "Free parking along State Street and ground level of garages",
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Free entry and garage parking with real snow play, Choo Choo Express mini train, and holiday DJ. Arrive early before the 66°F sun melts the snow.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-prairie-lights",
+      "name": "Prairie Lights",
+      "category": "holiday",
+      "url": "https://prairielights.org/hours-pricing/",
+      "image": null,
+      "occurrences": [
+        { "date": "2026-12-19", "start": "18:00", "end": "22:00", "notes": null },
+        { "date": "2026-12-20", "start": "18:00", "end": "22:00", "notes": null }
+      ],
+      "location": {
+        "name": "Lynn Creek Park",
+        "city": "Grand Prairie",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 50,
+        "adultMax": 149,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "$50 per car (up to 8 people); $149 Fast Pass"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "2-mile drive-through with 5M+ lights plus Holiday Village. Great toddler PJ outing for a 43°F Saturday night (expect weekend car lines).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-holiday-at-the-arboretum",
+      "name": "Holiday at the Arboretum",
+      "category": "holiday",
+      "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+      "image": {
+        "url": "https://dallasarboretum.imgix.net/wp-content/uploads/2026/10/31004727/12302025_Holiday_NineLadies-3575.jpg-scaled.jpg",
+        "alt": "Illuminated 12 Days of Christmas gazebo at Holiday at the Arboretum"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "17:00",
+          "notes": "Daytime admission; Holiday at Night runs 5–10 PM separately ticketed"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "17:00",
+          "notes": "Daytime admission; Holiday at Night runs 5–10 PM separately ticketed"
+        }
+      ],
+      "location": {
+        "name": "Dallas Arboretum and Botanical Garden",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 25.95,
+        "adultMax": null,
+        "childNote": "Kids 3–12 $21.95; 2 & under free",
+        "parkingNote": "$15 per vehicle",
+        "display": "$25.95 adults, $21.95 kids 3–12, 2 & under free; $15 parking"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Final season ever for the 12 Days of Christmas gazebos; stroller-friendly with changing tables.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-christmas-in-the-garden-fwbg",
+      "name": "Christmas in the Garden",
+      "category": "holiday",
+      "url": "https://fwbg.org/christmas-in-the-garden/",
+      "image": {
+        "url": "https://fwbg.org/wp-content/uploads/2025/09/fwbg-christmas-og.jpg",
+        "alt": "Christmas in the Garden light trail at Fort Worth Botanic Garden"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-19",
+          "start": "17:30",
+          "end": "20:00",
+          "notes": "Timed entry every 15 minutes 5:30–8:00 PM"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "17:30",
+          "end": "20:00",
+          "notes": "Timed entry every 15 minutes 5:30–8:00 PM"
+        }
+      ],
+      "location": {
+        "name": "Fort Worth Botanic Garden",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 20,
+        "adultMax": 39,
+        "childNote": "Kids 3–12 $13–$27; infants 0–2 free",
+        "parkingNote": null,
+        "display": "$20–$39 adults (advance/peak), kids 3–12 $13–$27, infants 0–2 free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "~90-min self-guided light trail with Santa through Dec 24; stroller-friendly.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-polyphonic-spree-holiday-extravaganza",
+      "name": "The Polyphonic Spree 23rd Annual Holiday Extravaganza",
+      "category": "concerts",
+      "url": "https://www.prekindle.com/event/66234-the-polyphonic-spree-23nd-annual-holiday-extravaganza-dallas",
+      "image": {
+        "url": "https://s3.us-east-1.amazonaws.com/prekindle.com/image/id/-2852527948957776559",
+        "alt": "The Polyphonic Spree 23rd Annual Holiday Extravaganza poster"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-19",
+          "start": "19:00",
+          "end": null,
+          "notes": "Doors 6:00 PM, show 7:00 PM"
+        }
+      ],
+      "location": {
+        "name": "Majestic Theatre",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "with-caveats",
+      "kidNotes": "All-ages variety show and kids 4 & under free on a lap, but runs ~4 hours starting at 7 PM and gets loud (ear protection or parents' night out)",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "All-ages 3-act holiday variety show and concert; ticketed (kids 4 & under free on a lap).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-texas-ballet-theater-nutcracker",
+      "name": "Texas Ballet Theater: The Nutcracker",
+      "category": "concerts",
+      "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+      "image": {
+        "url": "https://texasballettheater.org/wp-content/uploads/2026/02/Individual-performance-nutcracker-2.jpg",
+        "alt": "Texas Ballet Theater performance of The Nutcracker"
+      },
+      "occurrences": [
+        { "date": "2026-12-19", "start": "14:00", "end": null, "notes": "Also 8:00 PM" },
+        { "date": "2026-12-20", "start": "14:00", "end": null, "notes": "Also 7:00 PM" }
+      ],
+      "location": {
+        "name": "Bass Performance Hall",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "no",
+      "kidNotes": "2-hour seated ballet with intermission; better as a parents' date",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "~2-hour seated holiday ballet with intermission; ticketed, best as a parents' date.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-randy-rogers-band",
+      "name": "Randy Rogers Band with Jarrod Morris",
+      "category": "concerts",
+      "url": "https://www.billybobstexas.com/events/detail/randy-rogers-band",
+      "image": {
+        "url": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a8df7a9ef69f.jpg",
+        "alt": "Randy Rogers Band at Billy Bob's Texas"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-19",
+          "start": "22:00",
+          "end": null,
+          "notes": "Doors 6:00 PM, Jarrod Morris 9:00 PM, Randy Rogers Band 10:00 PM"
+        }
+      ],
+      "location": {
+        "name": "Billy Bob's Texas",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 30,
+        "adultMax": 75,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "$30 GA / $60–$75 reserved"
+      },
+      "kidFriendly": "no",
+      "kidNotes": "Late-night honky-tonk concert; parents' night out",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Late-night honky-tonk show with Jarrod Morris opening on the main stage.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-texas-halal-fest",
+      "name": "Texas Halal Fest 2026",
+      "category": "food",
+      "url": "https://www.eventbrite.com/e/dallas-texas-halal-fest-2026-tickets-2004966687334",
+      "image": {
+        "url": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199858447%252F1806688314863%252F1%252Foriginal.20261215-202600%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.472%26fp-y%3D0.133%26s%3D470168a0dc82c087cc1a5ee797b7910b&w=940&q=75",
+        "alt": "Texas Halal Fest 2026 at Oak Point Park in Plano"
+      },
+      "occurrences": [
+        { "date": "2026-12-19", "start": "12:00", "end": "22:00", "notes": null }
+      ],
+      "location": {
+        "name": "Oak Point Park / Red Tail Pavilion",
+        "city": "Plano",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": "Free parking",
+        "display": "Free entry and free parking (food/vendors extra)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "100+ halal food and bazaar vendors in an all-ages, stroller-friendly open park.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-dallas-farmers-market-holiday-shopping",
+      "name": "Holiday Shopping Weekend at Dallas Farmers Market",
+      "category": "food",
+      "url": "https://dallasfarmersmarket.org/event/holiday-shopping-dallas-farmers-market-2026/2026-12-20/",
+      "image": {
+        "url": "https://ertretuwha9.exactdn.com/wp-content/uploads/2026/10/Holiday_.jpg?strip=all",
+        "alt": "Holiday Shopping Weekend at Dallas Farmers Market"
+      },
+      "occurrences": [
+        { "date": "2026-12-19", "start": "09:00", "end": "17:00", "notes": null },
+        { "date": "2026-12-20", "start": "10:00", "end": "17:00", "notes": null }
+      ],
+      "location": {
+        "name": "Dallas Farmers Market",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free admission (food & shopping extra)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "either",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Indoor food hall and open-air Shed with Santa photos, kids' activities, balloon art, live music, stroller access, and changing tables.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-birdys-bagels-the-holly",
+      "name": "Birdy's Bagels Pop-Up at The Holly",
+      "category": "food",
+      "url": "https://ma.to/event/birdys-bagels-at-the-holly-20-dec-2026",
+      "image": {
+        "url": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/fbb880183f22980026cc527525ea39cc44fe679b10d1e2eaa8f984d82df0df83-original.webp",
+        "alt": "Birdy's Bagels pop-up at The Holly in Fort Worth"
+      },
+      "occurrences": [
+        { "date": "2026-12-20", "start": "08:00", "end": "12:00", "notes": null }
+      ],
+      "location": {
+        "name": "The Holly",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free entry (pay for bagels & coffee)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "either",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Scratch bagels, egg sandwiches, seasonal cream cheeses, and coffee in Near Southside — a great pre-nap morning stop.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-arbor-hills-nature-preserve",
+      "name": "Arbor Hills Nature Preserve",
+      "category": "outdoors",
+      "url": "https://www.plano.gov/arbor-hills-nature-preserve",
+      "image": null,
+      "occurrences": [
+        { "date": "2026-12-19", "start": "05:00", "end": "23:00", "notes": null },
+        { "date": "2026-12-20", "start": "05:00", "end": "23:00", "notes": null }
+      ],
+      "location": {
+        "name": "Arbor Hills Nature Preserve",
+        "city": "Plano",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 20
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": "Free parking",
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "200-acre preserve (~20 min from Little Elm) with paved stroller-friendly trails, observation tower, playground, and restrooms.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-grapevine-christmas-capital",
+      "name": "Grapevine — Christmas Capital of Texas",
+      "category": "day-trip",
+      "url": "https://www.grapevinetexasusa.com/christmas-capital-of-texas/",
+      "image": {
+        "url": "https://assets.simpleviewinc.com/sv-grapevine/image/upload/c_limit,h_1200,q_75,w_1200/v1/cms_resources/clients/grapevine/Drone_Show_Preview_0207_6e0110c2-5dcc-4bc8-9a5d-a1fb42df70d2.jpg",
+        "alt": "Christmas Capital of Texas festive display in Grapevine"
+      },
+      "occurrences": [
+        { "date": "2026-12-19", "start": null, "end": null, "notes": null },
+        { "date": "2026-12-20", "start": null, "end": null, "notes": null }
+      ],
+      "location": {
+        "name": "Historic Main Street & Peace Plaza",
+        "city": "Grapevine",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 30
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free to stroll Main Street & lights (paid add-ons extra)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Stroller-friendly holiday town outing (~30 min from Little Elm); free to stroll Historic Main Street and lights, with optional paid skating, trains, and ICE! at Gaylord Texan.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-itty-bitty-art-amon-carter",
+      "name": "Itty-Bitty Art: Finding Form",
+      "category": "day-trip",
+      "url": "https://www.cartermuseum.org/events/itty-bitty-art-finding-form-2026",
+      "image": {
+        "url": "https://d2ujpqfu85jxzw.cloudfront.net/website/panth-live/styles/social_share_cropped/s3/2026-08/20260603_ArtTales_006_o2.jpg?h=4b6ffbcb&itok=gHSx8Szs",
+        "alt": "Itty-Bitty Art sensory playtime at Amon Carter Museum of American Art"
+      },
+      "occurrences": [
+        { "date": "2026-12-19", "start": "10:00", "end": "11:00", "notes": null }
+      ],
+      "location": {
+        "name": "Amon Carter Museum of American Art",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free (advance reservation required)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Designed specifically for ages 24 months and under; quiet indoor museum with stroller access and changing tables",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": true,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Designed for ages 24 months and under with songs, finger plays, and sensory playtime in a quiet indoor museum.",
+      "tags": []
+    }
+  ]
+}
