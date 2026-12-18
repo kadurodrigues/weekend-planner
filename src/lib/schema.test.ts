@@ -31,7 +31,7 @@ describe("weekend files", () => {
   it("uses an organizer image only when the event page published one", () => {
     const current = weekendSchema.parse(loadWeek("2026-12-05"));
     const images = Object.fromEntries(current.events.map((event) => [event.id, event.image?.url ?? null]));
-    expect(images["2026-12-05-merry-little-elm-christmas"]).toMatch(/^https:\/\//);
+    expect(images["2026-12-05-merry-little-elm-christmas"]).toBeNull();
     expect(images["2026-12-05-dso-muppet-christmas-carol"]).toMatch(/^https:\/\//);
     expect(images["2026-12-05-alamo-prime-grandscape"]).toBeNull();
     expect(weekendSchema.parse(loadWeek("2026-11-14")).events[0].image).toBeNull();
