@@ -1,0 +1,708 @@
+{
+  "weekOf": "2026-12-26",
+  "generatedAt": "2026-12-25T12:32:00-06:00",
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": {
+    "summary": "Sunny and mild both days — Saturday high near 64°F and breezy (W/SW wind 15–20 mph, gusts to 35 mph), clear Saturday night near 39°F; Sunday sunny and calm, high near 58°F (light NNW wind 0–5 mph), mostly clear Sunday night near 38°F. Great for daytime parks/day trips (pack a light jacket/stroller wind cover Saturday) and bundle up for evening lights.",
+    "source": "NWS Dallas–Fort Worth",
+    "days": [
+      {
+        "date": "2026-12-26",
+        "label": "Saturday",
+        "condition": "sunny",
+        "highF": 64,
+        "lowF": 39,
+        "outdoorRecommended": true,
+        "notes": "Sunny and mild, high near 64°F, breezy W/SW wind 15–20 mph with gusts to 35 mph. Clear Saturday night near 39°F. Pack a light jacket or stroller wind cover."
+      },
+      {
+        "date": "2026-12-27",
+        "label": "Sunday",
+        "condition": "sunny",
+        "highF": 58,
+        "lowF": 38,
+        "outdoorRecommended": true,
+        "notes": "Sunny and calm, high near 58°F, light NNW wind 0–5 mph. Mostly clear Sunday night near 38°F."
+      }
+    ]
+  },
+  "easyPlan": "Saturday morning brunch at the brand-new Rustic at Grandscape followed by a cozy car-seat drive through free Deerfield Holiday Lights (or The Light Park in Frisco) after dark; Sunday morning stroll at LLELA Nature Preserve (or the free 11:30am Fort Worth Herd Cattle Drive + Kimbell Art Museum) in the calm sunshine.",
+  "events": [
+    {
+      "id": "2026-12-26-the-trains-at-northpark",
+      "name": "The Trains at NorthPark",
+      "category": "holiday",
+      "url": "https://northparkcenter.com/events/the-trains-at-northpark-2026/",
+      "image": {
+        "url": "https://mallmaverick.imgix.net/web/property_managers/42/properties/56/all/20261102155900/trains-at-northpark.png?fm=jpg&q=85&w=1200&h=630&fit=crop&auto=compress",
+        "alt": "The Trains at NorthPark holiday miniature train exhibit"
+      },
+      "occurrences": [
+        { "date": "2026-12-26", "start": "09:00", "end": "20:00", "notes": "Runs through Jan 3" },
+        { "date": "2026-12-27", "start": "12:00", "end": "18:00", "notes": "Runs through Jan 3" }
+      ],
+      "location": {
+        "name": "NorthPark Center",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 13,
+        "adultMax": null,
+        "childNote": "$11 kids",
+        "parkingNote": null,
+        "display": "$13 adults / $11 kids"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Indoors on Level 1, stroller-friendly, mall restrooms/changing tables, nap-friendly daytime hours, mesmerizing 1,600 ft of miniature trains.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": true,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Indoors on Level 1, stroller-friendly, mall restrooms/changing tables, nap-friendly daytime hours, mesmerizing 1,600 ft of miniature trains.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-the-light-park-at-riders-field",
+      "name": "The Light Park at Riders Field",
+      "category": "holiday",
+      "url": "https://www.thelightpark.com/locations/frisco-texas",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/68c32e43c3cf97e7c09a6ca2/68deb9b5923ee959eea061d5_Image-location-frisco.png",
+        "alt": "The Light Park drive-through Christmas lights tunnel in Frisco"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "17:30",
+          "end": "23:00",
+          "notes": "Hours run until 11 PM on December 18–26; runs through Jan 3"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "17:30",
+          "end": "22:00",
+          "notes": "Runs through Jan 3"
+        }
+      ],
+      "location": {
+        "name": "Riders Field",
+        "city": "Frisco",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": null,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Paid admission (one ticket per car, price varies by date)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Drive-through mile-long synced light show right next to Little Elm — toddler stays warm in their car seat away from the 39°F night air.",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Drive-through mile-long synced light show right next to Little Elm — toddler stays warm in their car seat away from the 39°F night air.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-deerfield-holiday-lights",
+      "name": "Deerfield Holiday Lights",
+      "category": "holiday",
+      "url": "https://dailymckinney.com/events/evt_WGocK3JYpQ9J",
+      "image": null,
+      "occurrences": [
+        { "date": "2026-12-26", "start": "19:00", "end": "23:00", "notes": "Through Dec 30" },
+        { "date": "2026-12-27", "start": "19:00", "end": "22:00", "notes": "Through Dec 30" }
+      ],
+      "location": {
+        "name": "Deerfield Subdivision",
+        "city": "Plano",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 20
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Classic free drive-through neighborhood light display ~20 min from Little Elm; cozy car-seat outing with no walking in the cold.",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Classic free drive-through neighborhood light display ~20 min from Little Elm; cozy car-seat outing with no walking in the cold.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-dallas-zoo-lights",
+      "name": "Dallas Zoo Lights",
+      "category": "holiday",
+      "url": "https://www.dallaszoo.com/zoo-lights/",
+      "image": {
+        "url": "https://dallaszoo.imgix.net/wp-content/uploads/2026/11/02121542/DZL-Flamingo-lantern.jpg",
+        "alt": "Glowing flamingo lantern display at Dallas Zoo Lights"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "17:30",
+          "end": "21:00",
+          "notes": "Reopens Dec 26 after Christmas Eve/Day closure; runs through Jan 3"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "17:30",
+          "end": "21:00",
+          "notes": "Runs through Jan 3"
+        }
+      ],
+      "location": {
+        "name": "Dallas Zoo",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 19,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": "Parking $15",
+        "display": "Tickets starting at $19, parking $15"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Over 2 million lights on paved stroller-friendly paths (note: most animals are asleep; dress warmly for upper-30s temps).",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Over 2 million lights on paved stroller-friendly paths (note: most animals are asleep; dress warmly for upper-30s temps).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-ice-featuring-harry-potter",
+      "name": "ICE! featuring Harry Potter™",
+      "category": "holiday",
+      "url": "https://tickets.gaylordtexan.com/eventperformances.asp?evt=243",
+      "image": {
+        "url": "https://tickets.gaylordtexan.com/uplimage/T_HPice_26_2.jpg",
+        "alt": "ICE! featuring Harry Potter carved ice attraction at Gaylord Texan"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": null,
+          "end": null,
+          "notes": "Open daily Dec 25 – Jan 3; timed entry"
+        },
+        {
+          "date": "2026-12-27",
+          "start": null,
+          "end": null,
+          "notes": "Open daily Dec 25 – Jan 3; timed entry"
+        }
+      ],
+      "location": {
+        "name": "Gaylord Texan",
+        "city": "Grapevine",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "with-caveats",
+      "kidNotes": "Walk-through hand-carved ice sculpture exhibit; parkas provided, very cold inside — works best for a bundled-up daytime slot rather than nap time.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Walk-through hand-carved ice sculpture exhibit; parkas provided, very cold inside — works best for a bundled-up daytime slot rather than nap time.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-a-christmas-carol",
+      "name": "A Christmas Carol (Dallas Theater Center)",
+      "category": "holiday",
+      "url": "https://dallastheatercenter.org/shows/a-christmas-carol-2026/",
+      "image": {
+        "url": "https://dallastheatercenter.org/wp-content/uploads/2026/03/ACC_2100x750-1.jpg",
+        "alt": "Dallas Theater Center A Christmas Carol stage production"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "14:00",
+          "end": null,
+          "notes": "Also 7:30 PM; final weekend"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "14:00",
+          "end": null,
+          "notes": "Final weekend"
+        }
+      ],
+      "location": {
+        "name": "Wyly Theatre",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "no",
+      "kidNotes": "Better for a grown-up outing than a 16-month-old due to theater length and volume.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Final weekend. Better for a grown-up outing than a 16-month-old due to theater length and volume.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-the-m-80s",
+      "name": "The M-80s (with Hip Hop Hooray)",
+      "category": "concerts",
+      "url": "https://www.prekindle.com/event/11547-m80s-and-metal-shop-plano",
+      "image": {
+        "url": "https://s3.us-east-1.amazonaws.com/prekindle.com/image/id/-2852527948890337682",
+        "alt": "The M-80s live at Lexus Box Garden at Legacy Hall"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "20:00",
+          "end": null,
+          "notes": "Doors 7:00 PM, show 8:00 PM"
+        }
+      ],
+      "location": {
+        "name": "Lexus Box Garden at Legacy Hall",
+        "city": "Plano",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free general admission (reserved tables paid)"
+      },
+      "kidFriendly": "no",
+      "kidNotes": "High-energy 80s tribute show on the outdoor patio close to Little Elm (loud & late-evening — better for adults or an early food-hall dinner).",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "All ages. High-energy 80s tribute show on the outdoor patio close to Little Elm (loud & late-evening — better for adults or an early food-hall dinner).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-love-actually-in-concert",
+      "name": "Love Actually in Concert",
+      "category": "concerts",
+      "url": "https://www.ticketdfw.com/event/love-actually-in-concert",
+      "image": {
+        "url": "https://attpac-media.imgix.net/wp-content/uploads/WinspearOperaHouse.jpeg",
+        "alt": "Winspear Opera House in the Dallas Arts District"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "19:30",
+          "end": null,
+          "notes": "One night only"
+        }
+      ],
+      "location": {
+        "name": "Winspear Opera House",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "no",
+      "kidNotes": "Full-length holiday film with live orchestra — great date-night pick.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Full-length holiday film with live orchestra — great date-night pick.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-eli-young-band",
+      "name": "Eli Young Band",
+      "category": "concerts",
+      "url": "https://www.billybobstexas.com/events/detail/eli-young-band",
+      "image": {
+        "url": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6a999e05e9de0.jpg",
+        "alt": "Eli Young Band at Billy Bob's Texas"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "22:00",
+          "end": null,
+          "notes": "Doors 6:00 PM, Hazard County 8:00 PM, main stage 10:00 PM"
+        }
+      ],
+      "location": {
+        "name": "Billy Bob's Texas",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 20,
+        "adultMax": 50,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "$20 GA / $40–$50 reserved"
+      },
+      "kidFriendly": "no",
+      "kidNotes": "Classic Texas country night out (late-night adults pick).",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Classic Texas country night out (late-night adults pick).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-young-and-strange-champions-of-magic",
+      "name": "Young & Strange: Champions of Magic",
+      "category": "concerts",
+      "url": "https://www.eisemanncenter.com/event/?i=12401",
+      "image": null,
+      "occurrences": [
+        { "date": "2026-12-27", "start": "14:00", "end": null, "notes": null }
+      ],
+      "location": {
+        "name": "Eisemann Center, Hill Performance Hall",
+        "city": "Richardson",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 69.99,
+        "adultMax": 199.99,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "$69.99–$199.99"
+      },
+      "kidFriendly": "with-caveats",
+      "kidNotes": "Touring British illusion & comedy holiday show (afternoon matinee; best for older kids/adults due to loud stage effects).",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Touring British illusion & comedy holiday show (afternoon matinee; best for older kids/adults due to loud stage effects).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-the-rustic-the-colony",
+      "name": "The Rustic — The Colony (Grandscape)",
+      "category": "food",
+      "url": "https://www.therustic.com/the-colony/",
+      "image": {
+        "url": "https://www.therustic.com/media/v1/583/2024/06/R_FB_Concert_JessSepkowitz.jpg",
+        "alt": "The Rustic outdoor patio and live music stage"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "10:00",
+          "end": null,
+          "notes": "Open until 1:00 AM. Jam & Toast weekend brunch 10:00 AM–3:00 PM"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "10:00",
+          "end": "22:00",
+          "notes": "Jam & Toast weekend brunch 10:00 AM–3:00 PM"
+        }
+      ],
+      "location": {
+        "name": "The Rustic — The Colony (Grandscape)",
+        "city": "The Colony",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "yes",
+      "kidNotes": "Right next to Little Elm with a huge backyard patio, casual wood-fired menu, and easy daytime brunch timing before afternoon naps.",
+      "indoorOutdoor": "either",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Newly opened (Dec 18, 2026)! Free adjacent parking. Right next to Little Elm with a huge backyard patio, casual wood-fired menu, and easy daytime brunch timing before afternoon naps.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-truck-yard-the-colony",
+      "name": "Truck Yard The Colony (Grandscape)",
+      "category": "food",
+      "url": "https://truckyard.com/the-colony/faq/",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "11:00",
+          "end": null,
+          "notes": "Open until 1:00 AM"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "11:00",
+          "end": null,
+          "notes": "Open until midnight"
+        }
+      ],
+      "location": {
+        "name": "Truck Yard The Colony (Grandscape)",
+        "city": "The Colony",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free entry"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Laid-back outdoor patio where a toddler can move around during sunny midday hours before evening crowds pick up.",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Free entry, rotating food trucks + on-site kitchen + free live music. Laid-back outdoor patio where a toddler can move around during sunny midday hours before evening crowds pick up.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-llela-nature-preserve",
+      "name": "LLELA Nature Preserve",
+      "category": "outdoors",
+      "url": "https://www.llela.org/about/hours-and-fees",
+      "image": {
+        "url": "https://www.llela.org/home/showpublishedimage/8121/636153414088170000",
+        "alt": "LLELA Nature Preserve trails and wetlands in Lewisville"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "07:00",
+          "end": "17:00",
+          "notes": "Reopens Dec 26 after Christmas Day"
+        },
+        { "date": "2026-12-27", "start": "07:00", "end": "17:00", "notes": null }
+      ],
+      "location": {
+        "name": "LLELA Nature Preserve",
+        "city": "Lewisville",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 5,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "$5/vehicle (Visa/Mastercard/Discover/debit only; no cash, AmEx, or tap-to-pay)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Just minutes from Little Elm — 2,000+ acres of trails and wetlands ideal for a sunny Sunday morning outing when winds are calm (58°F).",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Just minutes from Little Elm — 2,000+ acres of trails and wetlands ideal for a sunny Sunday morning outing when winds are calm (58°F).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-klyde-warren-park",
+      "name": "Klyde Warren Park",
+      "category": "outdoors",
+      "url": "https://www.klydewarrenpark.org/",
+      "image": null,
+      "occurrences": [
+        { "date": "2026-12-26", "start": "06:00", "end": "23:00", "notes": "Open daily" },
+        { "date": "2026-12-27", "start": "06:00", "end": "23:00", "notes": "Open daily" }
+      ],
+      "location": {
+        "name": "Klyde Warren Park",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Sheila and Jody Grant Children's Park toddler playground, wide paved stroller paths, food trucks, and restrooms with changing tables — easy sunny midday stop (bring a jacket for Saturday's breeze).",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Sheila and Jody Grant Children's Park toddler playground, wide paved stroller paths, food trucks, and restrooms with changing tables — easy sunny midday stop (bring a jacket for Saturday's breeze).",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-fort-worth-herd-cattle-drive",
+      "name": "Fort Worth Herd Cattle Drive (Fort Worth Stockyards)",
+      "category": "day-trip",
+      "url": "https://www.fortworth.com/the-herd/",
+      "image": {
+        "url": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/clients/fortworth/visitfortworth_23_1b81967f-8f2b-40f3-9b4e-ad1ea559aee2.jpg",
+        "alt": "Fort Worth Herd longhorn cattle drive in the Stockyards"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "11:30",
+          "end": null,
+          "notes": "Also 4:00 PM. Reopens Dec 26 after Christmas Day. Arrive 30 min early."
+        },
+        {
+          "date": "2026-12-27",
+          "start": "11:30",
+          "end": null,
+          "notes": "Also 4:00 PM. Arrive 30 min early."
+        }
+      ],
+      "location": {
+        "name": "Fort Worth Stockyards",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": 50
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": "Stockyards parking may have a fee",
+        "display": "Free (arrive 30 min early; Stockyards parking may have a fee)"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "~8-minute longhorn cattle drive down Exchange Ave — easy sidewalk stroller viewing and a fun ~45–50 min sunny Sunday day trip from Little Elm.",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "~8-minute longhorn cattle drive down Exchange Ave — easy sidewalk stroller viewing and a fun ~45–50 min sunny Sunday day trip from Little Elm.",
+      "tags": []
+    },
+    {
+      "id": "2026-12-26-kimbell-art-museum",
+      "name": "Kimbell Art Museum",
+      "category": "day-trip",
+      "url": "https://kimbellart.org/visit",
+      "image": {
+        "url": "https://kimbellart.org/sites/default/files/styles/large/public/2018-12/visit_Hero.jpg?itok=-n_4EsbJ",
+        "alt": "Kimbell Art Museum in Fort Worth"
+      },
+      "occurrences": [
+        {
+          "date": "2026-12-26",
+          "start": "10:00",
+          "end": "17:00",
+          "notes": "Reopens Dec 26 after Christmas Day"
+        },
+        { "date": "2026-12-27", "start": "12:00", "end": "17:00", "notes": null }
+      ],
+      "location": {
+        "name": "Kimbell Art Museum",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free permanent collection admission"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Quiet, stroller-friendly galleries with restrooms/changing tables — easy indoor pairing with a Fort Worth day trip.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": true,
+      "ticketsRequired": false,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Quiet, stroller-friendly galleries with restrooms/changing tables — easy indoor pairing with a Fort Worth day trip.",
+      "tags": []
+    }
+  ]
+}
