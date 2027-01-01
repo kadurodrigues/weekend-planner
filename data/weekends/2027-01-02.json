@@ -1,0 +1,753 @@
+{
+  "weekOf": "2027-01-02",
+  "generatedAt": "2027-01-01T12:35:00-06:00",
+  "timezone": "America/Chicago",
+  "home": { "city": "Little Elm", "state": "TX" },
+  "weather": {
+    "summary": "Do outdoor things and holiday lights on Saturday, and keep Sunday morning indoors.",
+    "source": "NWS Dallas–Fort Worth",
+    "days": [
+      {
+        "date": "2027-01-02",
+        "label": "Saturday",
+        "condition": "partly sunny",
+        "highF": 77,
+        "lowF": null,
+        "outdoorRecommended": true,
+        "notes": "Partly sunny and warm, high near 77°F, with a breezy south wind gusting to 30 mph. Storms are likely after midnight Saturday night (60%)."
+      },
+      {
+        "date": "2027-01-03",
+        "label": "Sunday",
+        "condition": "storms",
+        "highF": 74,
+        "lowF": 49,
+        "outdoorRecommended": false,
+        "notes": "Showers and thunderstorms before noon (80%), then partly sunny, high near 74°F, falling to about 70°F. Sunday night is clear, low near 49°F."
+      }
+    ]
+  },
+  "easyPlan": "Saturday morning, free family art at the Nasher and DMA, then a nap, then Dallas Zoo Lights Saturday night while it's still dry. On rainy Sunday morning, go to The Trains at NorthPark on its final day (the toddler gets in free).",
+  "events": [
+    {
+      "id": "2027-01-02-dallas-zoo-lights",
+      "name": "Dallas Zoo Lights",
+      "category": "holiday",
+      "url": "https://www.dallaszoo.com/zoo-lights/",
+      "image": {
+        "url": "https://dallaszoo.imgix.net/wp-content/uploads/2026/11/02121542/DZL-Flamingo-lantern.jpg",
+        "alt": "glowing flamingo lantern at Dallas Zoo Lights"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "17:30",
+          "end": "21:00",
+          "notes": "Saturday night is the dry night."
+        },
+        {
+          "date": "2027-01-03",
+          "start": "17:30",
+          "end": "21:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Dallas Zoo",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 19,
+        "adultMax": null,
+        "childNote": "Under 3 free",
+        "parkingNote": null,
+        "display": "From $19, under 3 free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Strollers work on the paved paths.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": true,
+      "ticketsRequired": null,
+      "status": "changed",
+      "statusNotes": "Sunday, Jan 3 is the final day.",
+      "summary": "Nightly 5:30–9 p.m. through Jan 3. Last-chance reminder from last week.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-holiday-at-the-arboretum",
+      "name": "Holiday at the Arboretum",
+      "category": "holiday",
+      "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+      "image": {
+        "url": "https://dallasarboretum.imgix.net/wp-content/uploads/2026/10/31004727/12302025_Holiday_NineLadies-3575.jpg-scaled.jpg",
+        "alt": "lit Nine Ladies Dancing gazebo at the Dallas Arboretum"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": "17:00",
+          "notes": "Daytime 9 a.m.–5 p.m. Holiday at Night 5–10 p.m."
+        },
+        {
+          "date": "2027-01-03",
+          "start": "09:00",
+          "end": "17:00",
+          "notes": "Daytime 9 a.m.–5 p.m. Holiday at Night 5–10 p.m."
+        }
+      ],
+      "location": {
+        "name": "Dallas Arboretum",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 21.95,
+        "adultMax": 25.95,
+        "childNote": "Child 3–12 $17.95–$21.95. Under 3 isn't in the child price band. Holiday at Night $35–$40 online, $4 more at the gate.",
+        "parkingNote": null,
+        "display": "Daytime adult $21.95–$25.95, child 3–12 $17.95–$21.95. Holiday at Night $35–$40 online, $4 more at the gate."
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "It's good for strollers, and a daytime visit fits around naps.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": true,
+      "ticketsRequired": null,
+      "status": "changed",
+      "statusNotes": "Sunday, Jan 3 is the final day, and the last season for the 12 Days of Christmas gazebos.",
+      "summary": "Nov 11 – Jan 3. Final season for the 12 Days of Christmas gazebos.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-christmas-in-the-garden",
+      "name": "Christmas in the Garden",
+      "category": "holiday",
+      "url": "https://fwbg.org/christmas-in-the-garden/",
+      "image": {
+        "url": "https://fwbg.org/wp-content/uploads/2025/09/fwbg-christmas-og.jpg",
+        "alt": "holiday lights at Fort Worth Botanic Garden"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "17:30",
+          "end": "20:00",
+          "notes": "Timed entry every 15 minutes from 5:30 to 8 p.m."
+        },
+        {
+          "date": "2027-01-03",
+          "start": "17:30",
+          "end": "20:00",
+          "notes": "Timed entry every 15 minutes from 5:30 to 8 p.m."
+        }
+      ],
+      "location": {
+        "name": "Fort Worth Botanic Garden",
+        "city": "Fort Worth",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 20,
+        "adultMax": 34,
+        "childNote": "Child 3–12 $13–$22, depending on peak or off-peak",
+        "parkingNote": null,
+        "display": "Advance tickets: adult $20–$34, child 3–12 $13–$22, depending on peak or off-peak"
+      },
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "changed",
+      "statusNotes": "Sunday, Jan 3 is the final day.",
+      "summary": "Through Jan 3. An outdoor walk among 22 light installations.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-trains-at-northpark",
+      "name": "The Trains at NorthPark",
+      "category": "holiday",
+      "url": "https://trainsatnorthpark.org/",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": null,
+          "end": null,
+          "notes": null
+        },
+        {
+          "date": "2027-01-03",
+          "start": null,
+          "end": null,
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "NorthPark",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 13,
+        "adultMax": null,
+        "childNote": "$11 children, under 2 free",
+        "parkingNote": null,
+        "display": "$13 adults, $11 children, under 2 free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "A great toddler pick for rainy Sunday morning. The toddler gets in free.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": true,
+      "ticketsRequired": null,
+      "status": "changed",
+      "statusNotes": "Sunday, Jan 3 is the final day.",
+      "summary": "Through Jan 3. Indoors and stroller-friendly. Proceeds go to Ronald McDonald House.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-snowday-galleria-dallas",
+      "name": "SNOWDAY at Galleria Dallas",
+      "category": "holiday",
+      "url": "https://galleriadallas.com/programs/events/snowday/",
+      "image": {
+        "url": "https://galleriadallas.com/wp-content/uploads/2026/10/111325_Galleria_Snowday_sw-CC2A7987.jpg",
+        "alt": "SNOWDAY holiday photo rooms at Galleria Dallas"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": null,
+          "end": null,
+          "notes": "Timed entry."
+        },
+        {
+          "date": "2027-01-03",
+          "start": null,
+          "end": null,
+          "notes": "Timed entry."
+        }
+      ],
+      "location": {
+        "name": "Galleria Dallas",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": null,
+        "adultMax": null,
+        "childNote": "Under 4 free",
+        "parkingNote": null,
+        "display": "Timed entry, under 4 free"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "Under 4 free, strollers welcome.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": true,
+      "ticketsRequired": true,
+      "status": "changed",
+      "statusNotes": "Sunday, Jan 3 is the final day.",
+      "summary": "Through Jan 3. A walk-through with an igloo, a candy-cane soda shop and an upside-down room.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-the-light-park-frisco",
+      "name": "The Light Park, Frisco",
+      "category": "holiday",
+      "url": "https://www.thelightpark.com/locations/frisco-texas",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/68c32e43c3cf97e7c09a6ca2/68deb9b5923ee959eea061d5_Image-location-frisco.png",
+        "alt": "drive-through light tunnel at The Light Park Frisco"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "17:30",
+          "end": "22:00",
+          "notes": "Open rain or shine."
+        },
+        {
+          "date": "2027-01-03",
+          "start": "17:30",
+          "end": "22:00",
+          "notes": "Last night. Open rain or shine."
+        }
+      ],
+      "location": {
+        "name": "Riders Field",
+        "city": "Frisco",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": null,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "One ticket per car"
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "You stay in the car, so it works past bedtime, and the toddler can doze in the car seat.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "changed",
+      "statusNotes": "The last night is Sunday, Jan 3.",
+      "summary": "Reminder from last week. Open 5:30–10 p.m., rain or shine.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-le-cure",
+      "name": "Le Cure",
+      "category": "concerts",
+      "url": "https://www.prekindle.com/event/86734-the-cure-tribute-le-cure-dallas",
+      "image": {
+        "url": "https://s3.us-east-1.amazonaws.com/prekindle.com/image/id/-2852527948963398066",
+        "alt": "Le Cure tribute band promo"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "20:00",
+          "end": null,
+          "notes": "Doors 7 p.m., show 8 p.m."
+        }
+      ],
+      "location": {
+        "name": "Granada Theater",
+        "city": "Dallas",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "no",
+      "kidNotes": "An adults' night out, too loud for a toddler.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Cure tribute. Sat Jan 2, doors 7 p.m., show 8 p.m.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-pride-in-the-name-of-u2",
+      "name": "Pride in the Name of U2",
+      "category": "concerts",
+      "url": "https://do214.com/events/2027/1/2/u2-tribute-pride-in-the-name-of-tickets",
+      "image": {
+        "url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35485155/68768aef-88e8-4481-b0df-0a1c2847b40e.jpg",
+        "alt": "Pride in the Name of U2 tribute band"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "18:00",
+          "end": null,
+          "notes": "Doors 6 p.m."
+        }
+      ],
+      "location": {
+        "name": "Legacy Hall's Lexus Box Garden",
+        "city": "Plano",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "U2 tribute. The outdoor stage sits next to a food hall.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-phantom-of-the-opera",
+      "name": "The Phantom of the Opera",
+      "category": "concerts",
+      "url": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "image": {
+        "url": "https://broadwaydallas.org/wp-content/uploads/2026/04/DSM_2627_Show_Web_Posters_PHA.jpg",
+        "alt": "Phantom of the Opera show poster"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "13:30",
+          "end": null,
+          "notes": "Also 7:30 p.m."
+        },
+        {
+          "date": "2027-01-03",
+          "start": "13:00",
+          "end": null,
+          "notes": "Also 7 p.m."
+        }
+      ],
+      "location": {
+        "name": "Music Hall at Fair Park",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": 52,
+        "adultMax": 57,
+        "childNote": "Kids 8 and up only",
+        "parkingNote": null,
+        "display": "Remaining tickets start around $52–$57"
+      },
+      "kidFriendly": "no",
+      "kidNotes": "Kids 8 and up only, so this one is for adults.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "changed",
+      "statusNotes": "The final performances are Sat 1:30 and 7:30 p.m. and Sun 1 and 7 p.m.",
+      "summary": "Sunday, Jan 3 is the final day.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-yearbys-barbecue-waterice",
+      "name": "Yearby's Barbecue & Waterice",
+      "category": "food",
+      "url": "https://www.localprofile.com/food-drink/yearbys-barbecue-waterice-expands-to-allen-12944461",
+      "image": {
+        "url": "https://www.vmcdn.ca/f/files/localprofile/images/542270825_18055971554622375_5461988844069458791_n.jpg;w=1200;h=800;mode=crop",
+        "alt": "Yearby's barbecue plate"
+      },
+      "occurrences": [],
+      "location": {
+        "name": "Yearby's Barbecue & Waterice",
+        "city": "Allen",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "yes",
+      "kidNotes": "It's casual and works with a toddler.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "The new Allen location of the Plano favorite, at 405 Central Expy S. D Magazine praised the brisket and hot links.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-insurgent-dallas-farmers-market",
+      "name": "Insurgent",
+      "category": "food",
+      "url": "https://www.insurgentfood.com/",
+      "image": null,
+      "occurrences": [],
+      "location": {
+        "name": "Dallas Farmers Market",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "yes",
+      "kidNotes": "Casual market seating, easy with a stroller.",
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": true,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "The Denton food-trailer champions' new stall, opened in late November. Check hours before going.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-arbor-hills-nature-preserve",
+      "name": "Arbor Hills Nature Preserve",
+      "category": "outdoors",
+      "url": "https://texaskidsadventures.com/arbor-hills-nature-preserve/",
+      "image": {
+        "url": "https://i1.wp.com/texaskidsadventures.com/wp-content/uploads/2020/10/Arbor-Hills-6652.jpg?fit=2048%2C1365&ssl=1",
+        "alt": "paved trail at Arbor Hills Nature Preserve"
+      },
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": null,
+          "end": null,
+          "notes": "Best on Saturday, before Sunday's storms."
+        },
+        {
+          "date": "2027-01-03",
+          "start": null,
+          "end": null,
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Arbor Hills Nature Preserve",
+        "city": "Plano",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "yes",
+      "kidNotes": "The paved loop is stroller-friendly.",
+      "indoorOutdoor": "outdoor",
+      "strollerFriendly": true,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "The paved loop is stroller-friendly, with creek views and picnic areas. Best on Saturday, before Sunday's storms.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-ice-harry-potter-gaylord-texan",
+      "name": "ice! featuring Harry Potter",
+      "category": "day-trip",
+      "url": "https://tickets.gaylordtexan.com/eventperformances.asp?evt=243",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": null,
+          "end": null,
+          "notes": null
+        },
+        {
+          "date": "2027-01-03",
+          "start": null,
+          "end": null,
+          "notes": "Last day."
+        }
+      ],
+      "location": {
+        "name": "Gaylord Texan",
+        "city": "Grapevine",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": false,
+        "adultMin": null,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Ticket prices vary by activity"
+      },
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": true,
+      "status": "changed",
+      "statusNotes": "The last day is Sunday, Jan 3.",
+      "summary": "Indoors (dress warm). A good rainy-Sunday outing, and you could add a stroll down historic Main Street. Reminder from last week.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-free-first-saturday-nasher",
+      "name": "Free First Saturday at the Nasher",
+      "category": "day-trip",
+      "url": "https://www.nashersculpturecenter.org/programs-events/programs-list/program/id/277",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "11:00",
+          "end": "17:00",
+          "notes": "Family art activities 11 a.m.–2 p.m."
+        }
+      ],
+      "location": {
+        "name": "Nasher Sculpture Center",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free admission 11 a.m.–5 p.m."
+      },
+      "kidFriendly": "yes",
+      "kidNotes": "A good late-morning stop with a toddler before nap.",
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Sat Jan 2, free admission 11 a.m.–5 p.m., family art activities 11 a.m.–2 p.m.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-dallas-museum-of-art",
+      "name": "Dallas Museum of Art",
+      "category": "day-trip",
+      "url": "https://dma.org/",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": null,
+          "end": null,
+          "notes": "Free admission on Jan 2–3."
+        },
+        {
+          "date": "2027-01-03",
+          "start": null,
+          "end": null,
+          "notes": "Free admission on Jan 2–3."
+        }
+      ],
+      "location": {
+        "name": "Dallas Museum of Art",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free admission on Jan 2–3"
+      },
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Right next door to the Nasher. The Dallas Morning News reports free admission on Jan 2–3.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-huntrx-hangouts-netflix-house",
+      "name": "HUNTR/X Hangouts at Netflix House",
+      "category": "day-trip",
+      "url": "https://www.netflix.com/house/dallas",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": "12:00",
+          "end": "16:00",
+          "notes": null
+        },
+        {
+          "date": "2027-01-03",
+          "start": "12:00",
+          "end": "16:00",
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Netflix House at Galleria Dallas",
+        "city": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": {
+        "isFree": true,
+        "adultMin": 0,
+        "adultMax": null,
+        "childNote": null,
+        "parkingNote": null,
+        "display": "Free"
+      },
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "indoor",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "scheduled",
+      "statusNotes": null,
+      "summary": "Sat and Sun from noon to 4 p.m., free KPop Demon Hunters crafts and photo ops.",
+      "tags": []
+    },
+    {
+      "id": "2027-01-02-little-elm-polar-5k",
+      "name": "Little Elm Polar 5K Run & Plunge",
+      "category": "outdoors",
+      "url": "https://runsignup.com/Race/TX/LittleElm/PolarPlunge5KFunRun",
+      "image": null,
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "start": null,
+          "end": null,
+          "notes": null
+        }
+      ],
+      "location": {
+        "name": "Little Elm Park",
+        "city": "Little Elm",
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "driveMinutesFromHome": null
+      },
+      "price": null,
+      "kidFriendly": "unknown",
+      "kidNotes": null,
+      "indoorOutdoor": "unknown",
+      "strollerFriendly": null,
+      "ticketsRequired": null,
+      "status": "changed",
+      "statusNotes": "Sold out.",
+      "summary": "Sat Jan 2, Little Elm Park.",
+      "tags": []
+    }
+  ]
+}
