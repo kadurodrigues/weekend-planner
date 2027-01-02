@@ -34,10 +34,7 @@
       "name": "A Merry Little Elm Christmas",
       "category": "holiday",
       "url": "https://www.discoverlittleelm.com/Events-Calendar/A-Merry-Little-Elm-Christmas-Parade-Tree-Lighting-2026",
-      "image": {
-        "url": "https://www.discoverlittleelm.com/files/content/tourism/v/18/events-calendar/modified-a-merry-little-elm-christmas/a-merry-little-elm-christmas-2026.png?w=1200",
-        "alt": "A Merry Little Elm Christmas"
-      },
+      "image": null,
       "occurrences": [
         {
           "date": "2026-12-05",

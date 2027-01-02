@@ -9,7 +9,7 @@ export function ArchivePage({ weeks }: { weeks: Weekend[] }) {
         <p className="text-sm font-semibold tracking-wide text-pine uppercase">Archive</p>
         <h1 className="mt-1 font-display text-4xl leading-none">Past weekends</h1>
         <p className="mt-3 text-base leading-relaxed text-muted">
-          Earlier Friday roundups, newest first. Open one to use the same filters.
+          Weekends we've already had, newest first. Open one to look through that list again.
         </p>
       </header>
 
@@ -32,7 +32,9 @@ export function ArchivePage({ weeks }: { weeks: Weekend[] }) {
                     : `${weekend.events.length} events`}
                 </span>
                 <span className="mt-1 text-base text-muted">
-                  {weekend.weather?.summary ?? "Weather was not in the saved list."}
+                  {weekend.weather?.summary ??
+                    weekend.events.find((event) => event.summary)?.summary ??
+                    "A shorter list from that Friday."}
                 </span>
               </Link>
             </li>

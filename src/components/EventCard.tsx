@@ -38,9 +38,7 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
     ? [`${weekdayName(occurrence.date)}, ${formatMonthDay(occurrence.date)}`, time].filter(Boolean).join(" · ")
     : "Day not listed";
   const place = placeLine(event.location.name, event.location.city);
-  const notes = [event.summary, event.statusNotes, event.kidNotes].filter(
-    (note): note is string => Boolean(note),
-  );
+  const notes = [event.summary, event.kidNotes].filter((note): note is string => Boolean(note));
   const uniqueNotes = notes.filter((note, index) => notes.indexOf(note) === index);
   const others = focusDate ? event.occurrences.filter((item) => item.date !== focusDate) : [];
   const facts = [
@@ -50,17 +48,25 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
     event.ticketsRequired ? "Tickets required" : null,
   ].filter((fact): fact is string => Boolean(fact));
 
-  const accent =
-    event.status === "moved" ? "bg-lake" : event.status === "scheduled" ? null : "bg-clay";
   const [imageFailed, setImageFailed] = useState(false);
-  const image = event.image && !imageFailed ? event.image : null;
+  const hidePoster = event.status === "changed" || event.status === "canceled";
+  const image = event.image && !imageFailed && !hidePoster ? event.image : null;
+  const gapLine = missingDetailsLine(event, Boolean(image));
 
   return (
     <article
       className={`flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card ${
-        event.status === "canceled" ? "opacity-70" : ""
+        event.status === "canceled" ? "opacity-80" : ""
+      } ${event.status === "changed" || event.status === "canceled" ? "border-clay" : ""} ${
+        event.status === "moved" ? "border-lake" : ""
       }`}
     >
+      {event.status !== "scheduled" ? (
+        <div className={event.status === "moved" ? "bg-lake/15 px-4 py-3" : "bg-clay/20 px-4 py-3"}>
+          <p className="text-sm font-semibold tracking-wide uppercase">{statusLabels[event.status]}</p>
+          {event.statusNotes ? <p className="mt-1 text-base leading-snug">{event.statusNotes}</p> : null}
+        </div>
+      ) : null}
       {image ? (
         <img
           src={image.url}
@@ -73,18 +79,10 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
         />
       ) : null}
       <div className="flex flex-1">
-      {accent ? <div className={`w-1.5 shrink-0 ${accent}`} aria-hidden="true" /> : null}
       <div className="flex min-w-0 flex-1 flex-col p-4">
-      <div className="flex items-start justify-between gap-3">
-        <p className="text-sm font-semibold tracking-wide text-pine uppercase">
-          {categoryLabels[event.category]}
-        </p>
-        {event.status !== "scheduled" ? (
-          <p className="rounded-full bg-chip px-2.5 py-1 text-sm font-semibold text-ink">
-            {statusLabels[event.status]}
-          </p>
-        ) : null}
-      </div>
+      <p className="text-sm font-semibold tracking-wide text-pine uppercase">
+        {categoryLabels[event.category]}
+      </p>
       <h3
         className={`mt-1 text-xl leading-snug font-semibold ${
           event.status === "canceled" ? "line-through" : ""
@@ -104,9 +102,8 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
         );
       })}
       {place ? <p className="mt-2 text-base">{place}</p> : null}
-      <p className={`mt-1 text-base ${event.price ? "font-semibold" : "text-muted"}`}>
-        {event.price ? event.price.display : "Price not listed"}
-      </p>
+      {event.price ? <p className="mt-1 text-base font-semibold">{event.price.display}</p> : null}
+      {gapLine ? <p className="mt-2 text-base leading-snug text-muted">{gapLine}</p> : null}
       {event.location.driveMinutesFromHome != null ? (
         <p className="mt-1 text-base">{formatDrive(event.location.driveMinutesFromHome)}</p>
       ) : null}
@@ -132,4 +129,18 @@ export function EventCard({ event, focusDate }: { event: WeekendEvent; focusDate
       </div>
     </article>
   );
+}
+
+function missingDetailsLine(event: WeekendEvent, showingImage: boolean): string | null {
+  const gaps: string[] = [];
+  if (!showingImage && !event.image) gaps.push("photo");
+  if (!event.url) gaps.push("page");
+  if (!event.price) gaps.push("price");
+  if (gaps.includes("photo") && gaps.includes("page") && gaps.includes("price")) {
+    return "No photo, page, or price in the note.";
+  }
+  if (gaps.includes("page") && gaps.includes("price")) return "No page or price in the note.";
+  if (gaps.length === 1 && gaps[0] === "price") return "No price in the note.";
+  if (gaps.length === 1 && gaps[0] === "page") return "No event page.";
+  return null;
 }
